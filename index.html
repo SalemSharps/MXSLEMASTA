@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="t001">Mistress Salem Asta | Bangkok</title>
+  <meta name="description"
+    content="Session offerings, booking protocol and screening. Professional dominant and kink educator based in Bangkok.">
+  <meta name="rating" content="adult">
+  <script>
+    (function () {
+      var l = "", h = document.documentElement;
+      try {
+        var q = /[?&]lang=(en|zh|th)/.exec(location.search);
+        if (q) { l = q[1]; localStorage.setItem("sa_lang", l); } else { l = localStorage.getItem("sa_lang") || ""; }
+      } catch (e) {}
+      window.SA_HASLANG = (l === "en" || l === "zh" || l === "th");
+      if (!window.SA_HASLANG) l = "en";
+      window.SA_LANG = l;
+      h.setAttribute("data-lang", l);
+      h.lang = l === "zh" ? "zh-Hans" : l;
+      if (l !== "en") {
+        h.classList.add("i18n-pending");
+        document.write('<script src="i18n/' + l + '.js"><\/script>');
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 3000);
+      }
+    })();
+  </script>
+  <script>
+    /* The welcome page (age and consent) always comes first */
+    try {
+      if (sessionStorage.getItem("sa_age_ok") !== "1") location.replace("welcome.html");
+    } catch (e) { location.replace("welcome.html"); }
+  </script>
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="preload" href="assets/fonts/BaronessBeatrice.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/libre-franklin/libre-franklin-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="cursors.js"></script>
+</head>
+
+<body>
+  <!-- Line icons: Arcticons (CC BY-SA 4.0, github.com/Arcticons-Team/Arcticons); LoyalFans monogram drawn to match. -->
+  <svg class="sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-fetlife" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40.14 13.81zc6.24-7.15-2.66-8.31-2.66-8.31c2.86 3.85 1.28 4.93.2 5.84l-.13.12A9.95 9.95 0 0 0 24 14.28a10 10 0 0 0-8.23-4.37a10 10 0 0 0-5.32 1.55l-.13-.12c-1.08-.91-2.66-2 .2-5.84c0 0-8.9 1.16-2.66 8.31A9.94 9.94 0 0 0 8 26.18L24 42.5l15.83-16.13l.08-.09l.08-.1a9.94 9.94 0 0 0 .16-12.37Z"/></symbol>
+    <symbol id="i-bluesky" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M24 32.19c0-.196.075.025.237.5c.874 2.577 4.289 12.631 12.096 4.593c4.111-4.232 2.208-8.463-5.275-9.741c4.28.73 9.094-.477 10.414-5.212c.38-1.362 1.028-9.752 1.028-10.885c0-5.676-4.96-3.892-8.02-1.587c-4.242 3.195-8.805 9.673-10.48 13.15c-1.675-3.477-6.238-9.954-10.48-13.15C10.46 7.553 5.5 5.77 5.5 11.445c0 1.133.647 9.523 1.028 10.885c1.32 4.735 6.133 5.943 10.414 5.212c-7.483 1.278-9.386 5.51-5.275 9.741c7.807 8.038 11.222-2.016 12.096-4.592c.162-.476.237-.697.237-.501"/></symbol>
+    <symbol id="i-substack" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40.025 10.082V5.5H7.747v4.582zm0 8.268v-4.58H7.747v4.581zm.231 24.149V22.318c0-.164-.973-.108-1.887-.108H9.402c-.914 0-1.655-.055-1.655.108v19.888c.281-.163 15.341-8.212 16.169-8.598c.516.297 13.646 7.338 16.34 8.891"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 48 48"><rect width="37" height="37" x="5.5" y="5.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" rx="4" ry="4"/><circle cx="35.35" cy="12.65" r="2.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="8.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M21.604 25.622L7.693 41.498M37.924 6.502L25.554 21.07M6.61 6.5l27.44 35h7.56l-27.439-35z"/></symbol>
+    <symbol id="i-throne" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m23.836 35.274l9.062-9.502c.536-.562.66-1.401.308-2.094l-8.542-16.82a.928.928 0 0 0-1.656 0l-8.541 16.82a1.83 1.83 0 0 0 .308 2.094z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M27.738 39.36a32140 32140 0 0 1-20.88-21.892c-.564-.59-1.543-.037-1.328.75l5.681 20.832a3.523 3.523 0 0 0 4.423 2.447c3.32-1.01 8.376-2.3 12.104-2.138Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M23.835 35.273c4.765-4.992 13.233-13.535 17.307-17.805c.565-.59 1.542-.038 1.328.749l-5.283 20.072a3.52 3.52 0 0 1-4.422 2.445a64 64 0 0 0-5.306-1.384"/></symbol>
+    <symbol id="i-loyalfans" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.5 5.5h27a5 5 0 0 1 5 5v27a5 5 0 0 1-5 5h-27a5 5 0 0 1-5-5v-27a5 5 0 0 1 5-5Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M14.5 15v18h8.5M26.5 33V15h8.5M26.5 24h7"/></symbol>
+  </svg>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#" onclick="showPage('about');return false">
+      <img src="assets/mark.png" alt="">
+      <span class="nav__name" data-i18n="t002">Salem Asta</span>
+    </a>
+    <nav class="nav__links" aria-label="Main" data-i18n-aria-label="t003">
+      <a href="#" onclick="showPage('about');return false" data-page="about" data-i18n="t004">About</a>
+      <a href="#" onclick="showPage('sessions');return false" data-page="sessions" data-i18n="t700">Sessions</a>
+      <a href="#" onclick="showPage('coaching');return false" data-page="coaching" data-i18n="t008">Coaching</a>
+      <a href="#" onclick="showPage('gallery');return false" data-page="gallery" data-i18n="t009">Gallery</a>
+      <a href="#" onclick="showPage('faq');return false" data-page="faq" data-i18n="t010">FAQ</a>
+      <a href="#" onclick="showPage('testimonials');return false" data-page="testimonials" data-i18n="t011">Testimonials</a>
+      <a href="#" onclick="showPage('news');return false" data-page="news" data-i18n="n001">News</a>
+    </nav>
+    <div class="lang-sw lang-sw--nav" role="group" aria-label="Language" lang="en"><a href="?lang=en" data-setlang="en" lang="en">EN</a><a href="?lang=zh" data-setlang="zh" lang="zh-Hans">&#20013;&#25991;</a><a href="?lang=th" data-setlang="th" lang="th">&#3652;&#3607;&#3618;</a></div>
+    <button class="nav__apply" onclick="openOverlay()" type="button" data-i18n="t012">Apply &#8599;</button>
+    <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="mobMenu" data-i18n="t013">Menu</button>
+  </header>
+
+  <nav class="mob-menu" id="mobMenu" aria-label="Mobile" data-i18n-aria-label="t014">
+    <a href="#" onclick="closeMob();showPage('about');return false" data-page="about" data-i18n="t004">About</a>
+    <a href="#" onclick="closeMob();showPage('sessions');return false" data-page="sessions" data-i18n="t700">Sessions</a>
+    <a href="#" onclick="closeMob();showPage('coaching');return false" data-page="coaching" data-i18n="t008">Coaching</a>
+    <a href="#" onclick="closeMob();showPage('gallery');return false" data-page="gallery" data-i18n="t009">Gallery</a>
+    <a href="#" onclick="closeMob();showPage('faq');return false" data-page="faq" data-i18n="t010">FAQ</a>
+    <a href="#" onclick="closeMob();showPage('testimonials');return false" data-page="testimonials" data-i18n="t011">Testimonials</a>
+    <a href="#" onclick="closeMob();showPage('news');return false" data-page="news" data-i18n="n001">News</a>
+    <a href="#" onclick="closeMob();openOverlay();return false" class="mob-menu__apply" data-i18n="t012">Apply &#8599;</a>
+    <div class="lang-sw lang-sw--mob" role="group" aria-label="Language" lang="en"><a href="?lang=en" data-setlang="en" lang="en">EN</a><a href="?lang=zh" data-setlang="zh" lang="zh-Hans">&#20013;&#25991;</a><a href="?lang=th" data-setlang="th" lang="th">&#3652;&#3607;&#3618;</a></div>
+  </nav>
+
+  <!-- ====== SESSIONS (in person + online) ====== -->
+  <div id="sessions-page" class="page" style="display:none">
+
+    <!-- 1. Hero -->
+    <section class="hero-cover hero-cover--short" id="svcHero">
+      <img class="hero-cover__img" src="assets/hero2.jpg" alt="Mistress Salem Asta" data-i18n-alt="t015">
+      <div class="hero-cover__veil"></div>
+      <div class="hero-cover__inner">
+        <p class="hero-cover__eyebrow" data-i18n="t016">Mistress Salem Asta &#183; Bangkok</p>
+        <h1 class="hero-cover__name" data-i18n="t700">Sessions</h1>
+        <p class="hero-cover__sub" data-i18n="t701">In person in Bangkok, or online wherever you are. Every session is negotiated in advance.</p>
+        <div class="hero-cover__acts">
+          <button class="btn btn--lg" type="button" onclick="jumpTo('ss-inperson')" data-i18n="t702">In-Person &#8595;</button>
+          <button class="btn btn--lg btn--ghost" type="button" onclick="jumpTo('ss-online')" data-i18n="t703">Online &#8595;</button>
+        </div>
+      </div>
+      <span class="hero-cover__scroll" aria-hidden="true" data-i18n="t018">Scroll</span>
+    </section>
+
+    <div class="headline wrap"><p class="headline__text" data-i18n="q001">Hand your power over. You&#8217;ve wanted to since you walked in.</p></div>
+
+    <!-- 2. In-Person -->
+    <section class="bk-hero ss-block" id="ss-inperson">
+      <div class="bk-hero__text">
+        <p class="meta" data-i18n="t704">Private dungeon or your hotel &#183; Bangkok</p>
+        <h2 class="bk-hero__title" data-i18n="t705">In-Person</h2>
+        <p class="bk-hero__lede" data-i18n="t232">Ready to request a private session?</p>
+        <p class="prose" data-i18n="t706">Tell me your kinks, your limits and how you want to feel, during the session and after it. I shape the rest. Aftercare is part of every session.</p>
+        <dl class="on-facts">
+          <div><dt class="meta" data-i18n="t707">Length</dt><dd data-i18n="t708">90 minutes to 4 hours</dd></div>
+          <div><dt class="meta" data-i18n="t709">Hours</dt><dd data-i18n="t712">2 PM to 11 PM</dd></div>
+          <div><dt class="meta" data-i18n="t713">Place</dt><dd data-i18n="t714">My dungeon or your hotel</dd></div>
+          <div><dt class="meta" data-i18n="t021">Notice</dt><dd data-i18n="t715">At least 7 days</dd></div>
+        </dl>
+        <div class="bk-hero__acts">
+          <button class="btn btn--lg" onclick="openOverlay('inperson')" type="button" data-i18n="t710">Apply for in-person &#8599;</button>
+          <button class="btn btn--lg btn--ghost" onclick="jumpTo('bk-proto')" type="button" data-i18n="t716">Read the non-negotiables</button>
+        </div>
+      </div>
+      <figure class="bk-hero__img">
+        <img src="assets/booking/portrait.jpg" alt="Mistress Salem Asta in a red-lit room" style="object-position:50% 30%" data-i18n-alt="t242">
+      </figure>
+    </section>
+
+    <div class="headline wrap"><p class="headline__text" data-i18n="q002">Be owned from wherever you are.</p></div>
+
+    <!-- 3. Online -->
+    <section class="bk-hero on-hero ss-block" id="ss-online">
+      <div class="bk-hero__text">
+        <p class="meta" data-i18n="t027">Online domination</p>
+        <h2 class="bk-hero__title" data-i18n="t025">Online</h2>
+        <p class="bk-hero__lede" data-i18n="t076">Distance is not a limitation. Neither is a quiet evening at home.</p>
+        <p class="prose" data-i18n="t077">Wherever you are, I can reach you. Through your screen, in real time, under my direction.</p>
+        <ul class="on-tags">
+          <li data-i18n="t093">Pain play</li><li data-i18n="t094">Food play</li><li data-i18n="t095">Humiliation</li><li data-i18n="t096">Foot worship</li><li data-i18n="t097">Feminization</li>
+          <li data-i18n="t098">Chastity</li><li data-i18n="t099">JOI</li><li data-i18n="t100">CEI</li><li data-i18n="t101">Obedience training</li>
+        </ul>
+        <div class="bk-hero__acts">
+          <button class="btn btn--lg" onclick="openOverlay('online')" type="button" data-i18n="t711">Apply for online &#8599;</button>
+        </div>
+      </div>
+      <figure class="bk-hero__img">
+        <img src="assets/online/online-sessions.jpg" alt="Online Sessions, Mistress Salem Asta" width="1179" height="1406" loading="lazy">
+      </figure>
+    </section>
+
+    <section class="section wrap">
+      <div class="sv-block">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t717">Online<br>sessions</h2>
+          <p class="caption" data-i18n="t718">30 minutes, 1 hour or 1.5 hours.</p>
+        </header>
+        <div class="ledger">
+          <article class="svc svc--plain r">
+            <div>
+              <h3 class="svc__title" data-i18n="t719">Text-only session</h3>
+              <p class="svc__note" data-i18n="t109">Real-time, text-based control and direction. No media. No distractions.</p>
+            </div>
+          </article>
+          <article class="svc svc--plain r">
+            <div>
+              <h3 class="svc__title" data-i18n="t720">Voicemail-only session</h3>
+              <p class="svc__note" data-i18n="t721">My voice, sent to you as recorded messages.</p>
+            </div>
+          </article>
+          <article class="svc svc--plain r">
+            <div>
+              <h3 class="svc__title" data-i18n="t640">Leisure Call</h3>
+              <p class="svc__note" data-i18n="t642">Your time, my voice. Talk, be directed, or simply listen.</p>
+            </div>
+          </article>
+          <article class="svc svc--plain r">
+            <div>
+              <h3 class="svc__title" data-i18n="t722">Custom message</h3>
+              <p class="svc__note" data-i18n="t723">Something else in mind? Describe it in the form.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="sv-block ss-gap">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t117">Training<br>programs</h2>
+          <p class="caption" data-i18n="t118">Ideal for busy schedules and time zones. You don&#8217;t need to reply instantly.</p>
+        </header>
+        <div>
+          <ul class="ss-days r"><li data-i18n="t120">1 day</li><li data-i18n="t122">3 days</li><li data-i18n="t724">5 days</li><li data-i18n="t124">1 week</li></ul>
+          <p class="prose on-note r" data-i18n="t725">I will not give more than 3 tasks per day. I am not available from 9 PM to 9 AM GMT+7.</p>
+        </div>
+      </div>
+      <div class="sv-block ss-gap">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t726">Custom<br>video</h2>
+        </header>
+        <div class="ledger">
+          <article class="svc svc--plain r">
+            <div>
+              <h3 class="svc__title" data-i18n="t727">Made on request</h3>
+              <p class="svc__note" data-i18n="t728">A video made only for you. Describe what you want in the form.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="photo-statement r">
+      <img src="assets/services/band-blue.jpg" alt="Mistress Salem Asta in a private dungeon" loading="lazy"
+        style="object-position:60% 45%" data-i18n-alt="t054">
+      <div class="photo-statement__veil"></div>
+      <div class="photo-statement__cap">
+        <p class="meta" data-i18n="t055">Private dungeon &nbsp;&#183;&nbsp; Bangkok</p>
+      </div>
+    </div>
+
+    <!-- 4. Before you apply -->
+    <section class="section wrap" id="bk-info">
+      <div class="sec-head r">
+        <h2 data-i18n="t729">Before<br>you apply</h2><span class="meta" data-i18n="t730">In person and online</span>
+      </div>
+      <div class="bk-info ss-info r">
+        <div>
+          <h3 data-i18n="t245">Advance booking</h3>
+          <p data-i18n="t731">The first 7 days from today cannot be booked. After that, choose a time between 2 PM and 11 PM GMT+7.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t732">Details</h3>
+          <p data-i18n="t733">Details will be provided after your application is accepted.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t734">Deposit</h3>
+          <p data-i18n="t735">A deposit is required for a session to begin. It is non-refundable.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t247">Mandatory vetting</h3>
+          <p data-i18n="t248">All new applicants must complete the required screening process. Submission does not guarantee acceptance.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t249">Professional standards</h3>
+          <p data-i18n="t250">Sessions are conducted within clearly negotiated boundaries, informed consent, and appropriate safety protocols.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t131">Boundaries</h3>
+          <p data-i18n="t132">No nudity from Mistress. No unethical content.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t133">Conduct</h3>
+          <p data-i18n="t134">A professional, consent-based space. Time-wasters are blocked without notice.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t251">Confidentiality</h3>
+          <p data-i18n="t252">Your personal information and session details are handled with discretion.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Non-negotiables (the In-Person form shows a copy of this list) -->
+    <section class="section section--warm wrap" id="bk-proto">
+      <div class="sec-head r">
+        <h2 data-i18n="t258">Non-Negotiable<br>Session Protocols</h2><span class="meta meta--red" data-i18n="t259">Not open to discussion</span>
+      </div>
+      <div class="bk-protos">
+        <article class="bk-proto r">
+          <span class="bk-proto__n num" aria-hidden="true">01</span>
+          <h3 data-i18n="t260">No sexual access</h3>
+          <div>
+            <p data-i18n="t261">The Mistress does not engage in sexual intercourse with clients.</p>
+            <p data-i18n="t262">The slave may not touch the Mistress unless explicit permission or instruction has been given. Any
+              sexual harassment, unauthorized contact, boundary violation, or sexual misconduct will result in the
+              <strong>immediate termination of the session without refund</strong>.</p>
+          </div>
+        </article>
+        <article class="bk-proto r">
+          <span class="bk-proto__n num" aria-hidden="true">02</span>
+          <h3 data-i18n="t263">Pay before play</h3>
+          <div>
+            <p data-i18n="t264">All session fees must be paid in full before the session begins. <strong>No payment, no
+                session.</strong></p>
+          </div>
+        </article>
+        <article class="bk-proto r">
+          <span class="bk-proto__n num" aria-hidden="true">03</span>
+          <h3 data-i18n="t265">Safety takes priority over the clock</h3>
+          <div>
+            <p data-i18n="t266">BDSM carries inherent physical and psychological risks. The Mistress reserves the right to delay,
+              modify, pause, reschedule, or end a session if she determines that proceeding would compromise safety,
+              judgment, or the quality of the experience.</p>
+            <p data-i18n="t267">Minor delays may occasionally be necessary to ensure that the session can proceed safely and smoothly.
+            </p>
+          </div>
+        </article>
+        <article class="bk-proto r">
+          <span class="bk-proto__n num" aria-hidden="true">04</span>
+          <h3 data-i18n="t268">Strictly sober sessions</h3>
+          <div>
+            <p data-i18n="t269">No alcohol or recreational drugs are permitted before or during the session.</p>
+            <p data-i18n="t270">Intoxication clouds judgment, compromises consent, and falls outside my risk profile. Anyone arriving
+              under the influence will be refused service. Those who require substances to participate should seek
+              another provider.</p>
+            <p data-i18n="t271">Alternative grounding methods can be discussed during negotiation.</p>
+          </div>
+        </article>
+        <article class="bk-proto r">
+          <span class="bk-proto__n num" aria-hidden="true">05</span>
+          <h3 data-i18n="t272">Requests are welcome. Control is not.</h3>
+          <div>
+            <p data-i18n="t273">You may communicate your needs, limits, concerns, and preferences politely during negotiation and
+              throughout the session.</p>
+            <p data-i18n="t274">However, attempting to direct the Mistress, control the scene, repeatedly challenge instructions, or
+              top from the bottom is not permitted. <strong>You may request. You may not command.</strong></p>
+            <p class="bk-proto__coda" data-i18n="t275">Consent allows communication. Submission requires discipline.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. After you apply -->
+    <section class="section wrap" id="ss-after">
+      <div class="bk-split">
+        <div>
+          <p class="meta meta--ink ab-label r" data-i18n="t736">After you apply</p>
+          <p class="pull pull--editorial r" data-i18n="t254">Message first.<br>Do not call<br>without permission.</p>
+          <p class="caption r" style="margin-top:18px;max-width:44ch" data-i18n="t256">Incomplete enquiries, unsolicited calls, repeated messages, or attempts
+            to bypass protocol will be deprioritized.</p>
+        </div>
+        <ol class="tg-steps r" data-delay=".08">
+          <li><span class="num">01</span>
+            <div>
+              <h3 data-i18n="t737">I read your application</h3>
+              <p data-i18n="t738">You will hear back within 48 hours.</p>
+            </div>
+          </li>
+          <li><span class="num">02</span>
+            <div>
+              <h3 data-i18n="t739">I contact you</h3>
+              <p data-i18n="t740">If you are accepted, I will contact you, mostly via Telegram or your email.</p>
+            </div>
+          </li>
+          <li><span class="num">03</span>
+            <div>
+              <h3 data-i18n="t741">You pay the deposit</h3>
+              <p data-i18n="t742">We agree on the details, then you pay the deposit.</p>
+            </div>
+          </li>
+          <li><span class="num">04</span>
+            <div>
+              <h3 data-i18n="t743">We begin</h3>
+              <p data-i18n="t744">The full session fee is paid before the session begins.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="split">
+        <div>
+          <p class="meta" style="margin-bottom:14px" data-i18n="t289">Next step</p>
+          <p class="pull r" data-i18n="t745">Choose your<br>session</p>
+          <p class="caption r" data-delay=".08" style="margin-top:18px;max-width:50ch" data-i18n="t291">The application takes about ten
+            minutes. Answer accurately. Incomplete applications are not reviewed.</p>
+        </div>
+        <div class="split__acts">
+          <button class="btn btn--lg" onclick="openOverlay('inperson')" type="button" data-i18n="t710">Apply for in-person &#8599;</button>
+          <button class="btn btn--lg btn--ghost" onclick="openOverlay('online')" type="button" data-i18n="t711">Apply for online &#8599;</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ====== COACHING ====== -->
+  <div id="coaching-page" class="page" style="display:none">
+
+    <section class="bk-hero on-hero">
+      <div class="bk-hero__text">
+        <p class="meta" data-i18n="t137">Dominatrix &#183; Kink educator &#183; Community organizer</p>
+        <h1 class="bk-hero__title" data-i18n="t138">Private<br>Coaching</h1>
+        <p class="bk-hero__lede" data-i18n="t139">Strictly one-on-one and confidential. In person in Bangkok or online.</p>
+        <p class="prose" data-i18n="t140">You already know what you want. What&#8217;s missing is the structure, the skill and the confidence
+          to hold it. I give you all three, built from years of real sessions, community leadership and training as a
+          certified NLP coach and soon-to-be certified hypnotherapist. Honest, strategic and trauma-informed. Nothing
+          sold as fantasy.</p>
+        <div class="bk-hero__acts">
+          <button class="btn btn--lg" type="button" onclick="openOverlay('coaching')" data-i18n="t141">Fill in the student form &#8599;</button>
+          <button class="btn btn--lg btn--ghost" type="button" onclick="jumpTo('co-sessions')" data-i18n="t750">Session formats</button>
+        </div>
+      </div>
+      <figure class="bk-hero__img">
+        <img src="assets/about/portrait-red.jpg" alt="Mistress Salem Asta" style="object-position:50% 30%" data-i18n-alt="t015">
+      </figure>
+    </section>
+
+    <div class="headline wrap"><p class="headline__text" data-i18n="q003">Be the one they can trust at their most vulnerable.</p></div>
+
+    <section class="section section--warm wrap">
+      <div class="sec-head r">
+        <h2 data-i18n="t143">Two ways<br>to learn</h2><span class="meta" data-i18n="t144">Theory and practical</span>
+      </div>
+      <div class="cred-grid r">
+        <div class="cred">
+          <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t035">Theory</p>
+          <p data-i18n="t145">The why beneath the play. Psychology of power exchange, negotiation, reading people, conditioning,
+            aftercare and building dynamics that last beyond the scene. For those who want understanding before
+            touch.</p>
+        </div>
+        <div class="cred">
+          <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t036">Practical</p>
+          <p data-i18n="t146">Hands-on, guided and supervised. Technique, positioning, intensity, safety and presence, learned by
+            doing. You practice on training materials first, then, when you&#8217;re ready, on yourself or a partner you
+            bring. For those ready to put it in their body.</p>
+        </div>
+      </div>
+      <p class="bk-quote r" data-i18n="t147">Most people need both. We decide the balance together.</p>
+    </section>
+
+    <section class="section wrap">
+      <div class="sec-head r">
+        <h2 data-i18n="t148">Two ways<br>to meet</h2><span class="meta" data-i18n="t037">In person or online</span>
+      </div>
+      <div class="cred-grid r">
+        <div class="cred">
+          <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t040">In person</p>
+          <p data-i18n="t149">Privately at my dungeon in Bangkok. Full theory and practical work.</p>
+        </div>
+        <div class="cred">
+          <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t025">Online</p>
+          <p data-i18n="t150">Discreet video calls wherever you are. Ideal for theory, strategy, negotiation and guided practice in
+            your own space.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="bk-split">
+        <div>
+          <p class="meta meta--ink ab-label r" data-i18n="t151">Your privacy</p>
+          <p class="pull pull--editorial r" data-i18n="t152">What you bring to me stays with me.</p>
+        </div>
+        <div class="bk-split__body">
+          <p class="prose r" data-delay=".06" data-i18n="t751">Sessions are never recorded without your consent, and never shared or discussed. Your name, identity and reasons for coming are held in confidence. In-person sessions take place in my private space, away from public view. Online calls are just the two of us.</p>
+          <p class="bk-quote r" data-delay=".1" data-i18n="t154">Discretion isn&#8217;t an extra here. It&#8217;s the foundation everything else is
+            built on.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="section-label-row r" style="margin-bottom:clamp(21px,3vw,44px)">
+        <p class="meta meta--ink" data-i18n="t155">What we can work on</p>
+        <p class="caption" data-i18n="t156">Everything here is negotiated. Nothing is assumed.</p>
+      </div>
+      <div class="pgrid pgrid--2 r">
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t157">Kink &amp; Play</p>
+          <p data-i18n="t158">Femdom and power dynamics &#183; Topping and scene leadership &#183; Bondage &#183; Impact &#183; Medical play
+            &#183; Psychological play &#183; Negotiation and vetting &#183; Safety and harm reduction &#183; Aftercare and
+            reintegration</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t159">Power &amp; Presence</p>
+          <p data-i18n="t160">Command and natural authority &#183; Growing as a Domme &#183; Teaching and workshop skills &#183; Dungeon
+            design &#183; Writing with authority</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t161">Business &amp; Brand</p>
+          <p data-i18n="t162">Building a niche community &#183; Social media in restricted spaces &#183; Positioning &#183; Monetization
+            without losing yourself</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t163">Stress &amp; Longevity</p>
+          <p data-i18n="t164">Passion vs pressure &#183; Regulation and recovery &#183; Compassion fatigue and burnout &#183; Resilience after
+            conflict or setbacks &#183; Reputation management</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="bk-split">
+        <div>
+          <p class="meta meta--ink ab-label r" data-i18n="t165">Who this is for</p>
+          <p class="pull pull--editorial r" data-i18n="t166">Honest, from someone who has done the work.</p>
+        </div>
+        <div class="bk-split__body">
+          <ul class="co-list r" data-delay=".06">
+            <li data-i18n="t167">The curious who feel overwhelmed and want guidance before trying anything.</li>
+            <li data-i18n="t168">Beginners who need structure.</li>
+            <li data-i18n="t169">Experienced players refining their craft.</li>
+            <li data-i18n="t170">Tops building confidence.</li>
+            <li data-i18n="t171">Dommes building authority, a brand or a business.</li>
+            <li data-i18n="t172">Anyone who wants an honest perspective from someone who has actually done the work.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="sec-head r">
+        <h2 data-i18n="t173">From my<br>students</h2><span class="meta" data-i18n="t174">Student words</span>
+      </div>
+      <div class="co-quotes r">
+        <figure class="co-quote">
+          <blockquote data-i18n="t175">&#8220;I was left very impressed by her thorough attention to detail and comprehensive lesson plan.
+            I left the lesson with a strong enough understanding of needle play to begin safe and ethical practice
+            confidently, and a firm foundation from which to grow.&#8221;</blockquote>
+          <figcaption><span class="meta" data-i18n="t176">Chris</span><span class="meta meta--red" data-i18n="t177">Sharps Safety 101 &#215; Needle Play</span></figcaption>
+        </figure>
+        <figure class="co-quote">
+          <blockquote data-i18n="t178">&#8220;Within my first workshop, I was taught the needed basics, as well as the intricacies of the
+            subject that I would&#8217;ve never known from publicly available material. Lady Salem teaches in a way that is
+            personable, friendly, comfortable, and makes the subject a lot less intimidating. 11/10 experience, this is
+            an invaluable skillset taught by an invaluable teacher.&#8221;</blockquote>
+          <figcaption><span class="meta" data-i18n="t179">D. Stone</span><span class="meta meta--red" data-i18n="t180">Edgeplay Student</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap" id="co-sessions">
+      <div class="sv-block">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t025">Online</h2>
+          <p class="caption" data-i18n="t181">Discreet video calls. Choose the depth that fits the question.</p>
+        </header>
+        <div class="ledger">
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t182">Rapid Fire</h3>
+              <ul class="svc__tags"><li data-i18n="t184">One focused issue, immediate direction</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t185">15 minutes</p>
+          </article>
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t186">Strategy</h3>
+              <ul class="svc__tags"><li data-i18n="t188">A deeper dive with practical solutions</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t107">30 minutes</p>
+          </article>
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t189">Intensive</h3>
+              <ul class="svc__tags"><li data-i18n="t191">Full breakdown, strategy and implementation</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t048">60 minutes</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="sv-block">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t040">In person</h2>
+          <p class="caption" data-i18n="t192">Privately at my dungeon in Bangkok.</p>
+        </header>
+        <div class="ledger">
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t193">30 Minutes</h3>
+              <ul class="svc__tags"><li data-i18n="t194">Theory only</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t107">30 minutes</p>
+          </article>
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t195">60 Minutes</h3>
+              <ul class="svc__tags"><li data-i18n="t196">Theory or light practical</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t048">60 minutes</p>
+          </article>
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t197">2 Hours</h3>
+              <ul class="svc__tags"><li data-i18n="t198">Full practical</li></ul>
+            </div>
+            <p class="svc__len" data-i18n="t199">2 hours</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="sv-block">
+        <header class="sv-block__hd r">
+          <h2 class="sv-block__title" data-i18n="t200">On-demand<br>class</h2>
+          <p class="caption" data-i18n="t201">Learn at your own pace, from anywhere.</p>
+        </header>
+        <div class="ledger">
+          <article class="svc r">
+            <div>
+              <h3 class="svc__title" data-i18n="t202">Introduction to Bloodborne Pathogens</h3>
+              <ul class="svc__tags"><li data-i18n="t203">2-hour online video class</li></ul>
+              <p class="svc__note" data-i18n="t204">If your play ever draws blood, this is your foundation. Learn how bloodborne pathogens spread, how to prevent cross-contamination, how to set up and clean down safely, and what to do when something goes wrong. Built for edgeplayers, medical and needle players, and anyone who wants to play with blood responsibly. Watch at your own pace, from anywhere, as many times as you need. This is an educational introduction, not an official certification.</p>
+            </div>
+            <p class="svc__len" data-i18n="t205">Video class</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="bk-split">
+        <div>
+          <p class="meta meta--ink ab-label r" data-i18n="t206">How it works</p>
+          <p class="pull r" data-i18n="t207">Apply. Confirm.<br>Secure. Begin.</p>
+        </div>
+        <ol class="tg-steps r" data-delay=".08">
+          <li><span class="num">01</span>
+            <div>
+              <h3 data-i18n="t074">Apply</h3>
+              <p data-i18n="t208">Fill in the <a class="tlink" href="#" onclick="openOverlay('coaching');return false">student form</a> so I understand where you are and what you want.</p>
+            </div>
+          </li>
+          <li><span class="num">02</span>
+            <div>
+              <h3 data-i18n="t209">Confirm</h3>
+              <p data-i18n="t210">If we&#8217;re a fit, I&#8217;ll confirm with you and send payment details.</p>
+            </div>
+          </li>
+          <li><span class="num">03</span>
+            <div>
+              <h3 data-i18n="t211">Secure</h3>
+              <p data-i18n="t212">Pay your deposit or session fee to lock in your place.</p>
+            </div>
+          </li>
+          <li><span class="num">04</span>
+            <div>
+              <h3 data-i18n="t213">Begin</h3>
+              <p data-i18n="t214">I&#8217;ll contact you to schedule, and we start.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="sec-head r">
+        <h2 data-i18n="t215">House<br>rules</h2><span class="meta" data-i18n="t070">Before you apply</span>
+      </div>
+      <div class="bk-info r">
+        <div>
+          <h3 data-i18n="t216">Student form</h3>
+          <p data-i18n="t217">Every student starts with the <a class="tlink" href="#" onclick="openOverlay('coaching');return false">student form</a>.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t218">Payment and notice</h3>
+          <p data-i18n="t219">Payment or deposit is required before scheduling, and is non-refundable. Rescheduling needs 24 hours&#8217; notice.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t220">Preparation</h3>
+          <p data-i18n="t221">Come with your main focus ready. Respect the time; I respect yours.</p>
+        </div>
+        <div>
+          <h3 data-i18n="t133">Conduct</h3>
+          <p data-i18n="t222">No illegal or unethical requests. Safety, consent and personal responsibility come first.</p>
+        </div>
+      </div>
+      <div class="co-note r">
+        <p class="meta meta--red" data-i18n="t223">Disclaimer</p>
+        <p data-i18n="t224">This is coaching and education, not therapy. I am not a licensed therapist, doctor or legal professional.
+          For medical or mental health emergencies, please seek licensed support.</p>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="split">
+        <div>
+          <p class="meta" style="margin-bottom:14px" data-i18n="t225">Apply now &#183; Limited slots</p>
+          <p class="pull r" data-i18n="t226">Access is not intimacy.<br>Clarity is power.</p>
+          <p class="caption r" data-delay=".08" style="margin-top:18px;max-width:54ch" data-i18n="t227">Start with the <a class="tlink" href="#" onclick="openOverlay('coaching');return false">student form</a>.</p>
+        </div>
+        <div class="split__acts">
+          <button class="btn btn--lg" type="button" onclick="openOverlay('coaching')" data-i18n="t228">Fill in the student form &#8599;</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ====== ABOUT ====== -->
+  <div id="about-page" class="page" style="display:none">
+
+    <section class="hero-cover" id="aboutHero">
+      <img class="hero-cover__img" src="assets/hero.jpg" alt="Mistress Salem Asta" style="object-position:50% 18%" data-i18n-alt="t015">
+      <div class="hero-cover__veil"></div>
+      <div class="hero-cover__inner">
+        <p class="hero-cover__eyebrow" data-i18n="t292">Bangkok-based &#183; Sessions by Appointment Only</p>
+        <h1 class="hero-cover__name" data-i18n="t293">Mistress<br>Salem Asta</h1>
+        <p class="hero-cover__sub" data-i18n="t294">Professional Dominatrix &#183; BDSM Educator &#183; Sharps Artist</p>
+      </div>
+      <span class="hero-cover__scroll" aria-hidden="true" data-i18n="t018">Scroll</span>
+    </section>
+
+    <!-- Identity: statement left, facts right -->
+    <section class="ab-intro wrap r">
+      <p class="ab-intro__line ab-intro__statement">
+        <span class="ab-intro__row" data-i18n="t295">Prosocial sadist,</span>
+        <span class="ab-intro__row" data-i18n="t296">professional</span>
+        <span class="ab-intro__row" data-i18n="t297">dominatrix and</span>
+        <span class="ab-intro__row"><mark class="ab-intro__hl" data-i18n="t298">kink educator.</mark></span>
+      </p>
+      <dl class="ab-facts">
+        <div>
+          <dt class="meta" data-i18n="t299">Certifications</dt>
+          <dd data-i18n="t300">Bloodborne Pathogens<br>Phlebotomy<br>NLP Coaching</dd>
+        </div>
+        <div>
+          <dt class="meta" data-i18n="t301">Honorifics</dt>
+          <dd data-i18n="t302">Lady, Mistress,<br>Ma&#8217;am or Madame</dd>
+        </div>
+        <div>
+          <dt class="meta" data-i18n="t303">Sessions</dt>
+          <dd data-i18n="t304">In person in Bangkok, by appointment<br>Online, by appointment</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Philosophy: photo left, text right -->
+    <section class="section wrap">
+      <div class="ab-split ab-split--photo-left">
+        <figure class="ab-photo ab-photo--tall r">
+          <img src="assets/needle-corset.jpg" alt="Needle corset work by Mistress Salem Asta" loading="lazy"
+            style="object-position:50% 35%" data-i18n-alt="t305">
+          <figcaption class="ab-photo__cap" data-i18n="t306">Needle corset &#183; Sharps artistry</figcaption>
+        </figure>
+        <div class="ab-text r" data-delay=".08">
+          <p class="meta meta--ink ab-label" data-i18n="t307">What BDSM is to me</p>
+          <p class="ab-display" data-i18n="t308">Power.<br>Freedom.<br>Presence.</p>
+          <p class="prose" data-i18n="t309">To me, BDSM is a profound interplay of power, freedom, and vulnerability. It is a practice
+            that uncovers hidden strengths, often surprising us with what we once thought was beyond our reach.</p>
+          <p class="prose" data-i18n="t310">At its core, it is about connection, rooted in trust and mutual respect. Beyond the ability
+            to rely on one another, it demands self-discipline and full presence.</p>
+          <p class="prose" data-i18n="t311">Finding common ground that benefits both parties is essential. When practiced with care, it
+            becomes a gift that continuously gives.</p>
+          <p class="ab-sign" data-i18n="t015">Mistress Salem Asta</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why you're here: text left, portrait right -->
+    <section class="section section--warm wrap">
+      <div class="ab-split ab-split--photo-right">
+        <div class="ab-text">
+          <p class="meta meta--ink ab-label r" data-i18n="t312">Why you&#8217;re here</p>
+          <p class="ab-lede r" data-i18n="t313">You did not come to me for theatrics. You came for something deeper. Something real.</p>
+          <p class="prose r" data-delay=".06" data-i18n="t314">I disrupt patterns. Not for effect, but to change what has been running
+            you.</p>
+          <div class="why-list r" data-delay=".1">
+            <div class="why-item"><span class="why-n num">01</span>
+              <div>
+                <h3 data-i18n="t315">Permission to surrender without judgment</h3>
+                <p data-i18n="t316">Not just to act submissive, but to shed the facade. With me, you do not have to perform. You are
+                  allowed to fall apart, to open, to obey without shame.</p>
+              </div>
+            </div>
+            <div class="why-item"><span class="why-n num">02</span>
+              <div>
+                <h3 data-i18n="t317">Structure for your chaos</h3>
+                <p data-i18n="t318">The world does not hold you accountable. I do. I see you, set precise standards, and offer a
+                  container that demands your highest integrity while indulging your darkest desires.</p>
+              </div>
+            </div>
+            <div class="why-item"><span class="why-n num">03</span>
+              <div>
+                <h3 data-i18n="t319">A transformative experience</h3>
+                <p data-i18n="t320">I do not just play with what turns you on. I reshape what responds. Through tasks, restraint,
+                  ritual, or control, I give you access to parts of yourself you have not fully met.</p>
+              </div>
+            </div>
+          </div>
+          <p class="ab-close r" data-i18n="t321">And if you are truly ready, you will not recognise yourself after.</p>
+        </div>
+        <figure class="ab-photo ab-photo--sticky r" data-delay=".12">
+          <img src="assets/about/portrait-red.jpg" alt="Mistress Salem Asta in a red-lit room" loading="lazy"
+            style="object-position:50% 30%" data-i18n-alt="t242">
+          <figcaption class="ab-photo__cap" data-i18n="t322">Salem Asta &#183; Bangkok</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GRAPHIC SLOT: replace assets/graphics/statement-band.png with your artwork
+         (three lines, no logo). The text below only shows if that file is missing. -->
+    <div class="stmt-band">
+      <figure class="gfx gfx--band">
+        <img src="assets/graphics/statement-band.png" alt="Being seen. Being challenged. Becoming more."
+          loading="lazy" onerror="this.parentNode.classList.add('gfx--missing')" data-i18n-alt="t323">
+        <div class="gfx__fallback" aria-hidden="true">
+          <p class="stmt-band__line" data-i18n="t324">Being seen.</p>
+          <p class="stmt-band__line" data-i18n="t325">Being challenged.</p>
+          <p class="stmt-band__line" data-i18n="t326">Becoming more.</p>
+        </div>
+      </figure>
+    </div>
+
+    <!-- Background: image left, 2x2 credentials right -->
+    <section class="section wrap">
+      <div class="sec-head r">
+        <h2 data-i18n="t327">Background<br>&amp; Training</h2><span class="meta" data-i18n="t328">Verified practice</span>
+      </div>
+      <div class="ab-creds">
+        <figure class="ab-photo ab-photo--square r">
+          <img src="assets/about/latex-hood.jpg" alt="Mistress Salem Asta in a latex hood" loading="lazy"
+            style="object-position:50% 12%" data-i18n-alt="t329">
+        </figure>
+        <div class="cred-grid ab-creds__grid r" data-delay=".08">
+          <div class="cred">
+            <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t330">Medical</p>
+            <p data-i18n="t331">At least three years of medical background with hands-on training from mentors in related fields before
+              my current practice. Certified in Bloodborne Pathogens and Phlebotomy. Experienced in medfet with a
+              background in medical and psychological disciplines.</p>
+          </div>
+          <div class="cred">
+            <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t332">Mind &amp; Behavior</p>
+            <p data-i18n="t333">Certified NLP coach with five years of training in Neuro-Linguistic Programming, currently completing a
+              certification in hypnotherapy. A lifelong student of psychology, always learning and growing. My work
+              draws on hypnosis, shadow work, behavioral reading, attachment dynamics and trauma-aware practice. I
+              identify and dismantle limiting beliefs, read what isn&#8217;t being said, and design play that is negotiated
+              with precision and closed with real aftercare. Years as a mediator taught me to hold tension without
+              letting it break anything. Transformative, when properly negotiated.</p>
+          </div>
+          <div class="cred">
+            <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t334">Community</p>
+            <p data-i18n="t335">Community initiator for edgeplayers, promoting risk mitigation and informed kink practice. Member of an
+              SM community devoted to kink education and safety. Advocate for the betterment of sexual assault
+              survivors.</p>
+          </div>
+          <div class="cred">
+            <p class="meta meta--red" style="margin-bottom:12px" data-i18n="t336">Specialisations</p>
+            <p data-i18n="t337">Prosocial sadist and Sharps Top specialising in edgeplay. Impact top and bondage top, primarily within
+              FemDom power-exchange dynamics. Sessions conducted as a service top or artist depending on what is
+              negotiated.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="photo-statement r">
+      <img src="assets/about/public-event.jpg" alt="Mistress Salem Asta leading a scene at a public event"
+        loading="lazy" style="object-position:40% 45%" data-i18n-alt="t338">
+      <div class="photo-statement__veil"></div>
+      <div class="photo-statement__cap">
+        <p class="meta" data-i18n="t339">Public event &nbsp;&#183;&nbsp; Bangkok</p>
+      </div>
+    </div>
+
+    <div class="headline wrap"><p class="headline__text" data-i18n="q004">Be marked by your own choice.</p></div>
+
+    <section class="section section--warm wrap">
+      <div class="section-label-row r" style="margin-bottom:clamp(21px,3vw,44px)">
+        <p class="meta meta--ink" data-i18n="t340">Practices</p>
+        <p class="caption" data-i18n="t156">Everything here is negotiated. Nothing is assumed.</p>
+      </div>
+      <div class="pgrid r">
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t341">Power dynamics</p>
+          <p data-i18n="t342">Mistress&#8211;slave &#183; Dominant&#8211;submissive &#183; Sadist&#8211;masochist &#183;
+            Mentor&#8211;apprentice &#183; Disciplinarian &#183; Owner&#8211;toy &#183; Human&#8211;object</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t343">Bondage &amp; restraint</p>
+          <p data-i18n="t344">Hardware device bondage &#183; Mummification &#183; Shibari &#183; Breathplay &#183; Stainless steel &#183;
+            Leather &#183; Vacuum bags</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t345">Sharps &amp; impact</p>
+          <p data-i18n="t346">Knife play &#183; Needles &#183; Piercings &#183; Hooks &#183; Artistic cutting &#183; Suturing &#183;
+            Corporal punishment &#183; Whips &#183; Floggers &#183; Paddles</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t347">Erotic exploration</p>
+          <p data-i18n="t348">CBT &#183; Orgasm control &#183; Edging &#183; Chastity &#183; Pegging &#183; Golden showers &#183; Tease
+            &#183; Temperature play &#183; Fire &#183; Ice</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--ink" style="margin-bottom:10px" data-i18n="t349">Themes</p>
+          <p data-i18n="t350">Interrogation &#183; Boss &#183; Ritualistic &#183; Pagan &#183; Body modification &#183; Medical fantasy
+            &#183; Humiliation &#183; Degradation &#183; Slave training</p>
+        </div>
+        <div class="pblock">
+          <p class="meta meta--red" style="margin-bottom:10px" data-i18n="t351">Hard limits</p>
+          <p data-i18n="t352">No intercourse &#183; No castration or permanent body removal &#183; No scat &#183; No rape play &#183; No
+            race play &#183; No sissification (unless pre-existing crossdressing identity)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values: heading left, even grid right -->
+    <section class="section wrap">
+      <div class="ab-values r">
+        <h2 class="ab-values__hd" data-i18n="t353">What I value</h2>
+        <ul class="ab-values__grid">
+          <li data-i18n="t354">Clear communication</li>
+          <li data-i18n="t355">Consent</li>
+          <li data-i18n="t356">Curiosity</li>
+          <li data-i18n="t357">Optimism</li>
+          <li data-i18n="t358">Acts of service</li>
+          <li data-i18n="t359">Kind gestures</li>
+          <li data-i18n="t360">Presentable attire</li>
+          <li data-i18n="t361">Feedback</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap" id="elsewhere">
+      <div class="el r">
+        <h2 class="el__hd" data-i18n="t362">Find me elsewhere</h2>
+        <div class="el__grid">
+        <div class="el-group">
+          <p class="meta" data-i18n="t334">Community</p>
+          <ul>
+            <li><a href="https://fetlife.com/SalemAsta" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-fetlife"/></svg>FetLife</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t363">SalemAsta</span></a></li>
+            <li><a href="https://bsky.app/profile/ladysalemasta.bsky.social" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-bluesky"/></svg>Bluesky</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t364">@ladysalemasta.bsky.social</span></a></li>
+          </ul>
+        </div>
+        <div class="el-group">
+          <p class="meta" data-i18n="t365">Writing</p>
+          <ul>
+            <li><a href="https://substack.com/@salemasta9" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-substack"/></svg>Substack</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t366">@salemasta9</span></a></li>
+          </ul>
+        </div>
+        <div class="el-group">
+          <p class="meta" data-i18n="t367">Content</p>
+          <ul>
+            <li><a href="https://www.loyalfans.com/mistresssalemasta" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-loyalfans"/></svg>LoyalFans</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t368">mistresssalemasta</span></a></li>
+          </ul>
+        </div>
+        <div class="el-group">
+          <p class="meta" data-i18n="t369">Updates</p>
+          <ul>
+            <li><a href="https://www.instagram.com/mxsalemasta" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-instagram"/></svg>Instagram</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t370">@mxsalemasta</span></a></li>
+            <li><a href="https://x.com/maitressesalem" target="_blank" rel="noopener"><span class="el-name"><span class="el-lead"><svg class="ico el-ico" aria-hidden="true"><use href="#i-x"/></svg>X</span> <span class="el-arrow" aria-hidden="true">&#8599;</span></span><span class="el-handle" data-i18n="t371">@maitressesalem</span></a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collaborations: small section for artists, brands and performers -->
+    <section class="section wrap collab" id="collab">
+      <div class="collab__row r">
+        <div>
+          <p class="meta meta--red" data-i18n="t589">Collaborations</p>
+          <h2 class="collab__hd" data-i18n="t590">Artists, brands<br>&amp; performers</h2>
+        </div>
+        <div class="collab__body">
+          <p data-i18n="t591">Brand partnerships, performances, shoots and creative projects. If you have an idea you would like to make with me, tell me about it through the collaboration form.</p>
+          <a class="btn btn--lg btn--ghost" href="https://docs.google.com/forms/d/1lNY2MFo8W14snicaaaGyfctq68rkfW0ENwZCdcOS_P0/viewform" target="_blank" rel="noopener" data-i18n="t592">Collaboration form &#8599;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <div class="split">
+        <div>
+          <p class="meta" style="margin-bottom:14px" data-i18n="t372">Ready to proceed</p>
+          <p class="pull r" data-i18n="t752">Explore the<br>sessions</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+          <button class="btn btn--lg" onclick="showPage('sessions')" type="button" data-i18n="t753">View sessions &#8599;</button>
+          <button class="btn btn--lg btn--ghost" onclick="openOverlay()" type="button" data-i18n="t074">Apply</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- ====== GALLERY ====== -->
+  <div id="gallery-page" class="page" style="display:none">
+
+    <section class="gallery-hero wrap">
+      <div class="gallery-hero__grid">
+        <h1 data-i18n="t009">Gallery</h1>
+        <div class="gallery-hero__text">
+          <p data-i18n="t375">Selected works from private sessions, events and collaborations.</p>
+          <p class="caption" data-i18n="t376">All photographs are shared with permission and remain the sole property of Salem Asta.
+            Select any image to view it larger.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap gal-wrap">
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gal-row">
+          <figure class="gallery-item r" style="--a:1.777" data-src="assets/gallery/g-duo-throne.jpg">
+            <img src="assets/gallery/g-duo-throne.jpg" alt="Mistress Salem Asta with a hooded submissive" loading="lazy" data-i18n-alt="t377">
+            <figcaption class="gallery-item__cap"><p data-i18n="t378">Private session</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.716" data-src="assets/gallery/g-red-nurse.jpg">
+            <img src="assets/gallery/g-red-nurse.jpg" alt="Salem Asta in red latex" loading="lazy" data-i18n-alt="t379">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.572" data-src="assets/gallery/g-dark-seated.jpg">
+            <img src="assets/gallery/g-dark-seated.jpg" alt="Salem Asta seated in black latex" loading="lazy" data-i18n-alt="t380">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+        </div>
+        <div class="gal-row">
+          <figure class="gallery-item r" style="--a:0.769" data-src="assets/gallery/g-needle-corset.jpg">
+            <img src="assets/gallery/g-needle-corset.jpg" alt="Needle corset work by Salem Asta" loading="lazy" data-i18n-alt="t381">
+            <figcaption class="gallery-item__cap"><p data-i18n="t382">Needle corset</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:1.779" data-src="assets/gallery/g-leash-negative.jpg">
+            <img src="assets/gallery/g-leash-negative.jpg" alt="Leash scene printed as a negative" loading="lazy" data-i18n-alt="t383">
+            <figcaption class="gallery-item__cap"><p data-i18n="t384">Leash, in negative</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:1.016" data-src="assets/gallery/g-latex-hood.jpg">
+            <img src="assets/gallery/g-latex-hood.jpg" alt="Salem Asta in a latex hood" loading="lazy" data-i18n-alt="t385">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+        </div>
+        <div class="gal-row">
+          <figure class="gallery-item r" style="--a:0.562" data-src="assets/gallery/g-lace-wall.jpg">
+            <img src="assets/gallery/g-lace-wall.jpg" alt="Salem Asta in black lace beside a submissive" loading="lazy" data-i18n-alt="t386">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:1.529" data-src="assets/gallery/g-public-event.jpg">
+            <img src="assets/gallery/g-public-event.jpg" alt="Leash scene at a public event" loading="lazy" data-i18n-alt="t387">
+            <figcaption class="gallery-item__cap"><p data-i18n="t388">Public event</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.724" data-src="assets/gallery/g-curtain.jpg">
+            <img src="assets/gallery/g-curtain.jpg" alt="Salem Asta against a white curtain" loading="lazy" data-i18n-alt="t389">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.653" data-src="assets/gallery/g-red-room.jpg">
+            <img src="assets/gallery/g-red-room.jpg" alt="Salem Asta in a red-lit room" loading="lazy" data-i18n-alt="t390">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+        </div>
+        <div class="gal-row">
+          <figure class="gallery-item r" style="--a:1.659" data-src="assets/gallery/g-blue-bench.jpg">
+            <img src="assets/gallery/g-blue-bench.jpg" alt="Salem Asta lying on a bench in thigh-high boots" loading="lazy" data-i18n-alt="t391">
+            <figcaption class="gallery-item__cap"><p data-i18n="t392">Private dungeon</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.712" data-src="assets/gallery/g-red-corset.jpg">
+            <img src="assets/gallery/g-red-corset.jpg" alt="Salem Asta in a leather corset" loading="lazy" data-i18n-alt="t393">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+          <figure class="gallery-item r" style="--a:0.593" data-src="assets/gallery/g-dark-latex.jpg">
+            <img src="assets/gallery/g-dark-latex.jpg" alt="Salem Asta in black latex" loading="lazy" data-i18n-alt="t394">
+            <figcaption class="gallery-item__cap"><p data-i18n="t002">Salem Asta</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <div class="bk-split">
+        <div>
+          <p class="meta meta--ink ab-label r" data-i18n="t395">Telegram</p>
+          <p class="pull r" data-i18n="t396">The full gallery<br>lives on Telegram</p>
+          <p class="caption r" data-delay=".06" style="margin-top:18px;max-width:44ch" data-i18n="t397">Find it through the pinned
+            message in the Telegram chat.</p>
+        </div>
+        <ol class="tg-steps r" data-delay=".08">
+          <li><span class="num">01</span>
+            <div>
+              <h3 data-i18n="t398">Look beneath the chat name</h3>
+              <p data-i18n="t399">Open the Telegram chat and look at the top, directly beneath the chat name.</p>
+            </div>
+          </li>
+          <li><span class="num">02</span>
+            <div>
+              <h3 data-i18n="t400">Tap the pinned message</h3>
+              <p data-i18n="t401">A pinned message shows a small pushpin or thumbtack icon. Tap the pinned-message bar to open the
+                gallery.</p>
+            </div>
+          </li>
+          <li><span class="num">03</span>
+            <div>
+              <h3 data-i18n="t402">Scroll up for earlier media</h3>
+              <p data-i18n="t403">To view earlier photos and media, scroll all the way to the top of the channel or chat.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </div>
+
+  <!-- ====== FAQ ====== -->
+  <div id="faq-page" class="page" style="display:none">
+    <section class="gallery-hero wrap">
+      <div class="gallery-hero__grid">
+        <h1 data-i18n="t010">FAQ</h1>
+        <div class="gallery-hero__text">
+          <p data-i18n="t404">Answers to common questions about sessions, screening and protocol.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush wrap">
+      <div class="faq r">
+        <details class="faq__item">
+          <summary><span class="faq__n">01</span><span class="faq__q" data-i18n="t600">How do I book a session?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t754">Read the <a class="tlink" href="#" onclick="showPage('sessions');return false">Sessions</a> page in full, then fill in the application form for in-person or online.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">02</span><span class="faq__q" data-i18n="t602">What confirms my booking?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t603">Two things: your deposit, and a vetting call or in-person vetting meeting. A booking is not confirmed until both are complete. Vetting protects us both. It&#8217;s where we discuss expectations, limits and safety before anything begins.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">03</span><span class="faq__q" data-i18n="t604">Where are you located?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t605">I&#8217;m based in Bangkok, where I run my private dungeon. The exact location is shared one day before your session, once your booking is confirmed.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">04</span><span class="faq__q" data-i18n="t606">What is your confirmation and cancellation policy?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t607">Final confirmation is made one day before your session. Cancellations or changes made after that point forfeit the deposit, which is non-refundable.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">05</span><span class="faq__q" data-i18n="t608">Can I postpone my session?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t609">Yes, up to two times, as long as you let me know before the final confirmation. After a second postponement, the booking is closed and the deposit is forfeited.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">06</span><span class="faq__q" data-i18n="t610">What if I&#8217;m running late because of traffic?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t611">Bangkok traffic is famously unpredictable, so a window of one hour either side of your booked time is tolerated. Please message me as soon as you know you&#8217;ll be early or late, so I can prepare the space accordingly.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">07</span><span class="faq__q" data-i18n="t612">Is aftercare included?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t613">Yes. Aftercare is part of every session and I take it seriously. It lasts up to 45 minutes. Beyond that, it&#8217;s no longer aftercare but extended time, and my time is booked, not assumed.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">08</span><span class="faq__q" data-i18n="t614">Do you offer personal D/s dynamics outside of sessions?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t615">Yes, but never as a starting point. Most of the people I explore D/s with first met me in person, at munches, through paid dates, or as professional clients. Every one of them had a few sessions with me before any dynamic began. Those sessions show us both how we communicate, how limits are handled, and whether the trust holds. A dynamic built on that foundation starts on firmer ground than one built on messages alone.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">09</span><span class="faq__q" data-i18n="t616">How does someone become your sub or mentee?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t617">Both titles are granted, never expected. They aren&#8217;t something I offer on request, and asking for one won&#8217;t speed it up. They grow out of consistency, respect, and trust built in person.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary><span class="faq__n">10</span><span class="faq__q" data-i18n="t618">How does someone get featured on your page as a sub or mentee?</span><span class="faq__ic" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p data-i18n="t619">Being featured takes time. For some it comes after many encounters, for others after years. Naming someone on my page means I&#8217;m publicly vouching for them, so I only do it for people who have shown consistent respect, reliability, and trust in sessions, in the community, and over time.</p></div>
+        </details>
+      </div>
+      <div class="faq__more r">
+        <p class="caption" data-i18n="t593">Still have a question? Read the booking terms first, then reach out.</p>
+        <div class="soon__acts">
+          <button class="btn btn--lg btn--ghost" onclick="showPage('sessions')" type="button" data-i18n="t755">Session terms &#8599;</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <div id="testimonials-page" class="page" style="display:none">
+    <section class="gallery-hero wrap">
+      <div class="gallery-hero__grid">
+        <h1 data-i18n="t011">Testimonials</h1>
+        <div class="gallery-hero__text">
+          <p data-i18n="t407">Words from those who have knelt before.</p>
+          <p class="caption" data-i18n="t408">Shared with written consent. Names are withheld or replaced with scene names.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush wrap">
+      <div class="soon r">
+        <p class="soon__line" data-i18n="t594">Read the testimonials</p>
+        <p class="caption" data-i18n="t595">Clients, coaching students and play partners, in their own words. Some are written in their native language. The full collection opens on a separate page.</p>
+        <div class="soon__acts">
+          <a class="btn btn--lg" href="https://familiar-cap-9fa.notion.site/127e79fdf8aa80fc8cc8f94b9454a22d" target="_blank" rel="noopener" data-i18n="t596">Read testimonials &#8599;</a>
+          <button class="btn btn--lg btn--ghost" onclick="showPage('about')" type="button" data-i18n="t410">About Salem Asta &#8599;</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ====== NEWS (announcements + newsletter) ====== -->
+  <div id="news-page" class="page" style="display:none">
+    <section class="gallery-hero wrap">
+      <div class="gallery-hero__grid">
+        <h1 data-i18n="n001">News</h1>
+        <div class="gallery-hero__text">
+          <p data-i18n="n002">Announcements and newsletter.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <h2 data-i18n="n003">Announcements</h2>
+      <ul class="news-list" id="newsList"></ul>
+      <p class="caption" id="newsEmpty" data-i18n="n004">No announcements yet.</p>
+      <div class="news-social">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>
+        <span>Instagram: smclub_events</span>
+      </div>
+    </section>
+
+    <section class="section section--warm wrap">
+      <h2 data-i18n="n005">Newsletter</h2>
+      <p data-i18n="n006">Get travel dates and updates by email.</p>
+      <form class="news-form" id="newsForm" method="post" target="_blank">
+        <label class="meta" for="newsEmail" data-i18n="n007">Email address</label>
+        <input type="email" id="newsEmail" name="email" autocomplete="email" required>
+        <label class="news-check"><input type="checkbox" required> <span data-i18n="n008">I am 20 or older and want to receive the newsletter.</span></label>
+        <button class="btn btn--lg" id="newsBtn" type="submit" data-i18n="n009">Subscribe</button>
+        <p class="caption" id="newsSoon" data-i18n="n010" hidden>Newsletter signup opens soon.</p>
+        <p class="caption" data-i18n="n011">We will ask you to confirm by email. You can unsubscribe at any time. Your address is stored by our email service, Buttondown.</p>
+      </form>
+    </section>
+  </div>
+
+  <!-- ====== SHARED FOOTER ====== -->
+  <footer class="foot ft">
+    <div class="wrap">
+      <div class="ft__lead">
+        <p class="ft__statement" data-i18n="t411">Surrender.<br>Obedience.<br>Pain &amp; Ecstasy.</p>
+        <div class="ft__cta">
+          <p class="meta" data-i18n="t412">Sessions by application</p>
+          <button class="btn btn--lg" onclick="openOverlay()" type="button" data-i18n="t413">Apply for screening &#8599;</button>
+          <a class="ft__mail" href="mailto:salemastabook@proton.me" data-i18n="t414">salemastabook@proton.me</a>
+        </div>
+      </div>
+
+      <div class="ft__grid">
+        <div class="ft__brand">
+          <img src="assets/mark.png" alt="">
+          <div>
+            <p class="foot__name" data-i18n="t002">Salem Asta</p>
+            <p class="meta ft__place" data-i18n="t415">Bangkok &#183; By appointment</p>
+          </div>
+        </div>
+        <nav class="ft__col" aria-label="Footer" data-i18n-aria-label="t416">
+          <p class="meta" data-i18n="t417">Site</p>
+          <ul class="ft__links ft__links--2">
+            <li><a href="#" onclick="showPage('about');return false" data-i18n="t004">About</a></li>
+            <li><a href="#" onclick="showPage('sessions');return false" data-i18n="t700">Sessions</a></li>
+            <li><a href="#" onclick="showPage('coaching');return false" data-i18n="t008">Coaching</a></li>
+            <li><a href="#" onclick="showPage('gallery');return false" data-i18n="t009">Gallery</a></li>
+            <li><a href="#" onclick="showPage('faq');return false" data-i18n="t010">FAQ</a></li>
+            <li><a href="#" onclick="showPage('testimonials');return false" data-i18n="t011">Testimonials</a></li>
+            <li><a href="#" onclick="showPage('news');return false" data-i18n="n001">News</a></li>
+          </ul>
+        </nav>
+        <div class="ft__col">
+          <p class="meta" data-i18n="t418">Access</p>
+          <ul class="ft__links">
+            <li><a href="#" onclick="openOverlay();return false" data-i18n="t074">Apply</a></li>
+            <li><a href="https://throne.com/salemasta" target="_blank" rel="noopener" data-i18n="t287">Wishlist</a></li>
+            <li><a href="mailto:salemastabook@proton.me" data-i18n="t419">Inquiries</a></li>
+            <li><a href="https://docs.google.com/forms/d/1lNY2MFo8W14snicaaaGyfctq68rkfW0ENwZCdcOS_P0/viewform" target="_blank" rel="noopener" data-i18n="t589">Collaborations</a></li>
+            <li><div class="lang-sw lang-sw--foot" role="group" aria-label="Language" lang="en"><a href="?lang=en" data-setlang="en" lang="en">EN</a><a href="?lang=zh" data-setlang="zh" lang="zh-Hans">&#20013;&#25991;</a><a href="?lang=th" data-setlang="th" lang="th">&#3652;&#3607;&#3618;</a></div></li>
+          </ul>
+        </div>
+        <div class="ft__col">
+          <p class="meta" data-i18n="t420">Follow</p>
+          <ul class="ft__social">
+            <li><a class="ft-soc" href="https://fetlife.com/SalemAsta" target="_blank" rel="noopener" aria-label="FetLife" title="FetLife"><svg class="ico" aria-hidden="true"><use href="#i-fetlife"/></svg></a></li>
+            <li><a class="ft-soc" href="https://bsky.app/profile/ladysalemasta.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky" title="Bluesky"><svg class="ico" aria-hidden="true"><use href="#i-bluesky"/></svg></a></li>
+            <li><a class="ft-soc" href="https://substack.com/@salemasta9" target="_blank" rel="noopener" aria-label="Substack" title="Substack"><svg class="ico" aria-hidden="true"><use href="#i-substack"/></svg></a></li>
+            <li><a class="ft-soc" href="https://www.loyalfans.com/mistresssalemasta" target="_blank" rel="noopener" aria-label="LoyalFans" title="LoyalFans"><svg class="ico" aria-hidden="true"><use href="#i-loyalfans"/></svg></a></li>
+            <li><a class="ft-soc" href="https://www.instagram.com/mxsalemasta" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            <li><a class="ft-soc" href="https://x.com/maitressesalem" target="_blank" rel="noopener" aria-label="X" title="X"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ft__bottom">
+        <p class="foot__legal" data-i18n="t421">&copy; 2026 Mistress Salem Asta. No institution or individual is authorized to use,
+          copy, reproduce or distribute any portion of this site&#8217;s content, images, or text.</p>
+        <p class="meta" data-i18n="t422">20+ &#183; Applicants must be 20 or older</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" data-i18n-aria-label="t423">
+    <button class="lightbox__close" onclick="closeLightbox()" data-i18n="t424">&#10005; Close</button>
+    <button class="lightbox__nav lightbox__prev" onclick="lbNav(-1)" aria-label="Previous" data-i18n-aria-label="t425">&#8592;</button>
+    <img class="lightbox__img" id="lbImg" src="" alt="">
+    <button class="lightbox__nav lightbox__next" onclick="lbNav(1)" aria-label="Next" data-i18n-aria-label="t426">&#8594;</button>
+  </div>
+
+  <!-- ====== APPLY OVERLAY ====== -->
+  <div id="overlay" role="dialog" aria-modal="true" aria-label="Screening application" data-i18n-aria-label="t427">
+    <div class="gate" id="gate">
+      <img class="gate__wm" src="assets/mark.png" alt="">
+      <div class="gate__inner">
+        <p class="meta" data-i18n="t428">Mistress Salem Asta / Initial screening</p>
+        <h2 class="gate__title" data-i18n="t429">Initial<br>screening</h2>
+        <p class="gate__sub" data-i18n="t756">Complete this application to be considered for a session or coaching. If you pass the first review, you will be invited to continue with the full vetting process. All submissions are confidential.</p>
+        <ul class="gate__list">
+          <li><span class="gn meta">01</span><span data-i18n="t431">I am 20 years of age or older.</span></li>
+          <li><span class="gn meta">02</span><span data-i18n="t432">I understand this is an adult professional service and that no sexual
+              intercourse is offered.</span></li>
+          <li><span class="gn meta">03</span><span data-i18n="t434">I understand that submitting this application does not guarantee a
+              booking.</span></li>
+        </ul>
+        <div class="gate__tribute">
+          <p class="gate__fee-label" data-i18n="t437">Optional tribute</p>
+          <p class="gate__fee-desc" data-i18n="t438">A tribute is never required, but may receive priority consideration due to limited
+            availability. <a href="https://throne.com/salemasta" target="_blank" rel="noopener">Send a tribute on
+              Throne &#8599;</a></p>
+        </div>
+        <div class="gate__acts">
+          <button class="btn" type="button" onclick="passGate()" data-i18n="t439">I understand, continue</button>
+          <button class="btn btn--ghost" type="button" onclick="closeOverlay()" data-i18n="t440">Return to site</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Which form? -->
+    <div class="gate" id="pick" hidden>
+      <img class="gate__wm" src="assets/mark.png" alt="">
+      <div class="gate__inner">
+        <p class="meta" data-i18n="t441">Salem Asta / Application</p>
+        <h2 class="gate__title" data-i18n="t757">What are you<br>applying for?</h2>
+        <div class="doors">
+          <button class="door" type="button" onclick="startForm('inperson')"><strong data-i18n="t705">In-Person</strong><span data-i18n="t758">At my dungeon or your hotel in Bangkok, 90 minutes to 4 hours.</span><i aria-hidden="true">&#8594;</i></button>
+          <button class="door" type="button" onclick="startForm('online')"><strong data-i18n="t025">Online</strong><span data-i18n="t759">Text, voicemail, a call, a training program or a custom video.</span><i aria-hidden="true">&#8594;</i></button>
+          <button class="door" type="button" onclick="startForm('coaching')"><strong data-i18n="t008">Coaching</strong><span data-i18n="t760">Learn theory and practical skills. This is teaching, not a session.</span><i aria-hidden="true">&#8594;</i></button>
+        </div>
+        <div class="gate__acts"><button class="btn btn--ghost" type="button" onclick="closeOverlay()" data-i18n="t440">Return to site</button></div>
+      </div>
+    </div>
+
+    <div id="appNav" hidden>
+      <div class="app-nav">
+        <div class="app-nav__brand"><img src="assets/mark.png" alt=""><span class="app-nav__name" data-i18n="t441">Salem Asta /
+            Application</span></div>
+        <button class="app-nav__close" type="button" onclick="closeOverlay()" data-i18n="t424">&#10005; Close</button>
+      </div>
+      <div class="progress">
+        <div class="progress__bar">
+          <div class="progress__fill" id="pFill"></div>
+        </div>
+        <div class="progress__row"><span class="meta" id="pName"></span></div>
+      </div>
+    </div>
+
+    <div class="form-shell" id="formShell" hidden>
+      <div id="formHost"></div>
+      <p class="close-tribute" id="tributeLine" data-i18n="t654">Tribute is never required. It is always noticed. &#8594; <a class="tlink" href="https://throne.com/salemasta" target="_blank" rel="noopener">Throne</a></p>
+    </div>
+  </div>
+
+  <!-- Application result popup: sending, sent, or could not send -->
+  <div class="appres" id="notice" hidden role="alertdialog" aria-modal="true" aria-labelledby="ntTitle" aria-describedby="ntText">
+    <div class="appres__box" id="ntBox">
+      <div class="appres__icon" id="ntIcon" aria-hidden="true"></div>
+      <h2 class="appres__title" id="ntTitle"></h2>
+      <p class="appres__txt" id="ntText"></p>
+      <div class="appres__acts">
+        <button class="btn" type="button" id="ntAct"></button>
+        <button class="btn btn--ghost" type="button" id="ntAlt"></button>
+      </div>
+    </div>
+  </div>
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="news.js"></script>
+  <script src="app.js"></script>
+  <script src="forms.js"></script>
+</body>
+
+</html>

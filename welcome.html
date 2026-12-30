@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="t001">Mistress Salem Asta | Bangkok</title>
+  <meta name="description" content="Professional dominant and kink educator based in Bangkok. Adults only.">
+  <meta name="rating" content="adult">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="preload" href="assets/fonts/barlow-condensed/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/libre-franklin/libre-franklin-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var l = "", h = document.documentElement;
+      try {
+        var q = /[?&]lang=(en|zh|th)/.exec(location.search);
+        if (q) { l = q[1]; localStorage.setItem("sa_lang", l); } else { l = localStorage.getItem("sa_lang") || ""; }
+      } catch (e) {}
+      window.SA_HASLANG = (l === "en" || l === "zh" || l === "th");
+      if (!window.SA_HASLANG) l = "en";
+      window.SA_LANG = l;
+      h.setAttribute("data-lang", l);
+      h.lang = l === "zh" ? "zh-Hans" : l;
+      if (l !== "en") {
+        h.classList.add("i18n-pending");
+        document.write('<script src="i18n/' + l + '.js"><\/script>');
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 3000);
+      }
+    })();
+  </script>
+  <script src="cursors.js"></script>
+  <style>
+    html.leaving body {
+      opacity: 0;
+      transition: opacity .35s var(--ease);
+    }
+
+    .gate__eyebrow {
+      margin-bottom: 6px;
+    }
+
+    .gate__sub {
+      font-size: 15px;
+      color: var(--meta);
+      line-height: 1.7;
+      max-width: 46ch;
+      margin-top: 4px;
+    }
+  </style>
+  <script>
+    try {
+      if (sessionStorage.getItem("sa_age_ok") === "1") location.replace("index.html#about");
+    } catch (e) {}
+  </script>
+</head>
+
+<body>
+
+  <div class="gate" id="gate">
+    <img class="gate__wm" src="assets/mark.png" alt="">
+    <div class="gate__inner">
+      <div class="lang-sw lang-sw--gate" role="group" aria-label="Language" lang="en">
+        <a href="?lang=en" data-setlang="en" lang="en">English</a>
+        <a href="?lang=zh" data-setlang="zh" lang="zh-Hans">&#20013;&#25991;</a>
+        <a href="?lang=th" data-setlang="th" lang="th">&#3652;&#3607;&#3618;</a>
+      </div>
+      <p class="meta gate__eyebrow" data-i18n="t016">Mistress Salem Asta &#183; Bangkok</p>
+      <h1 class="gate__title" data-i18n="t559">Before you<br>enter</h1>
+      <p class="gate__sub" data-i18n="t560">This website is the personal space of Bangkok-based dominant and kink educator, Mistress Salem Asta, containing content relating to BDSM, dominance, fetish and kink, intended for curious and consenting adults.</p>
+      <ul class="gate__list">
+        <li><span class="gn meta">01</span><span data-i18n="t431">I am 20 years of age or older.</span></li>
+        <li><span class="gn meta">02</span><span data-i18n="t561">I understand that this site explores themes of BDSM, kink and power
+            exchange.</span></li>
+        <li><span class="gn meta">03</span><span data-i18n="t562">Accessing this content is permitted under the laws of my
+            jurisdiction.</span></li>
+      </ul>
+      <div class="gate__acts">
+        <button class="btn" type="button" id="enterBtn" data-i18n="t563">I understand, enter</button>
+        <button class="btn btn--ghost" type="button" id="leaveBtn" data-i18n="t564">This is not for me, leave</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="i18n.js"></script>
+  <script>
+    document.getElementById("enterBtn").addEventListener("click", function () {
+      try { sessionStorage.setItem("sa_age_ok", "1"); } catch (x) {}
+      document.documentElement.classList.add("leaving");
+      setTimeout(function () { location.href = "index.html#about"; }, 350);
+    });
+    document.getElementById("leaveBtn").addEventListener("click", function () {
+      location.href = "https://www.google.com";
+    });
+
+    (function () {
+      var ok = window.matchMedia("(pointer:fine)").matches &&
+        !window.matchMedia("(prefers-reduced-motion:reduce)").matches &&
+        !("ontouchstart" in window);
+      if (!ok) return;
+      if (typeof CURSOR_S_DEFAULT === "undefined") return;
+      var root = document.documentElement;
+      root.style.setProperty("--cur-default", CURSOR_S_DEFAULT);
+      root.style.setProperty("--cur-hover", CURSOR_S_HOVER);
+      root.classList.add("cx-loaded");
+    })();
+  </script>
+</body>
+
+</html>

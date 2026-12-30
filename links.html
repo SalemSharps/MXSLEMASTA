@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="t565">Salem Asta | Links</title>
+  <meta name="description" content="Salem Asta, Bangkok. Website, writing and social links.">
+  <link rel="icon" type="image/png" href="assets/mark.png">
+  <link rel="preload" href="assets/fonts/BaronessBeatrice.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-condensed/barlow-condensed-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var l = "", h = document.documentElement;
+      try {
+        var q = /[?&]lang=(en|zh|th)/.exec(location.search);
+        if (q) { l = q[1]; localStorage.setItem("sa_lang", l); } else { l = localStorage.getItem("sa_lang") || ""; }
+      } catch (e) {}
+      window.SA_HASLANG = (l === "en" || l === "zh" || l === "th");
+      if (!window.SA_HASLANG) l = "en";
+      window.SA_LANG = l;
+      h.setAttribute("data-lang", l);
+      h.lang = l === "zh" ? "zh-Hans" : l;
+      if (l !== "en") {
+        h.classList.add("i18n-pending");
+        document.write('<script src="i18n/' + l + '.js"><\/script>');
+        setTimeout(function () { h.classList.remove("i18n-pending"); }, 3000);
+      }
+    })();
+  </script>
+  <script src="cursors.js"></script>
+  <style>
+    body { min-height: 100svh; }
+    .lk {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: clamp(56px, 10vh, 112px) 20px clamp(40px, 8vh, 80px);
+    }
+    .lk__hd { text-align: center; margin-bottom: clamp(36px, 6vh, 56px); }
+    .lk__mark { height: 56px; width: auto; margin: 0 auto 22px; }
+    .lk__name {
+      font-family: var(--title);
+      font-weight: 400;
+      text-transform: uppercase;
+      font-size: clamp(44px, 12vw, 64px);
+      line-height: .9;
+      color: var(--ink);
+    }
+    .lk__place { margin-top: 14px; }
+    .lk__group + .lk__group { margin-top: clamp(28px, 4vh, 40px); }
+    .lk__label { padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+    .lk__list { list-style: none; }
+    .lk__list li { border-bottom: 1px solid var(--rule-2); }
+    .lk__list a {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 18px 2px;
+      transition: color .2s var(--ease), padding .25s var(--ease);
+    }
+    .lk__t {
+      font-family: var(--display); font-weight: 400; text-transform: uppercase;
+      font-size: clamp(24px, 6.4vw, 30px); line-height: 1; letter-spacing: .008em;
+    }
+    .lk__s { display: block; margin-top: 6px; font-size: 12.5px; color: var(--meta); }
+    .lk__arrow { color: var(--meta); font-size: 14px; flex-shrink: 0; transition: color .2s var(--ease), transform .2s var(--ease); }
+    .lk__list a:hover { color: var(--red); padding-left: 8px; }
+    .lk__list a:hover .lk__arrow { color: var(--red); transform: translate(2px, -2px); }
+    .lk__list a.is-primary .lk__t { font-weight: 600; }
+    .lk__lead { display: flex; align-items: center; gap: 16px; min-width: 0; }
+    .lk__ico { width: 28px; height: 28px; flex-shrink: 0; color: var(--ink); stroke-width: 2.4; transition: color .2s var(--ease); }
+    .lk__ico--mark { width: auto; height: 28px; }
+    .lk__list a:hover .lk__ico { color: var(--red); }
+    .lk__foot { margin-top: clamp(40px, 7vh, 64px); text-align: center; }
+    @media (prefers-reduced-motion: reduce) { .lk__list a:hover { padding-left: 2px; } }
+  </style>
+</head>
+
+<body>
+  <!-- Line icons: Arcticons (CC BY-SA 4.0, github.com/Arcticons-Team/Arcticons); LoyalFans monogram drawn to match. -->
+  <svg class="sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+    <symbol id="i-fetlife" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40.14 13.81zc6.24-7.15-2.66-8.31-2.66-8.31c2.86 3.85 1.28 4.93.2 5.84l-.13.12A9.95 9.95 0 0 0 24 14.28a10 10 0 0 0-8.23-4.37a10 10 0 0 0-5.32 1.55l-.13-.12c-1.08-.91-2.66-2 .2-5.84c0 0-8.9 1.16-2.66 8.31A9.94 9.94 0 0 0 8 26.18L24 42.5l15.83-16.13l.08-.09l.08-.1a9.94 9.94 0 0 0 .16-12.37Z"/></symbol>
+    <symbol id="i-bluesky" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M24 32.19c0-.196.075.025.237.5c.874 2.577 4.289 12.631 12.096 4.593c4.111-4.232 2.208-8.463-5.275-9.741c4.28.73 9.094-.477 10.414-5.212c.38-1.362 1.028-9.752 1.028-10.885c0-5.676-4.96-3.892-8.02-1.587c-4.242 3.195-8.805 9.673-10.48 13.15c-1.675-3.477-6.238-9.954-10.48-13.15C10.46 7.553 5.5 5.77 5.5 11.445c0 1.133.647 9.523 1.028 10.885c1.32 4.735 6.133 5.943 10.414 5.212c-7.483 1.278-9.386 5.51-5.275 9.741c7.807 8.038 11.222-2.016 12.096-4.592c.162-.476.237-.697.237-.501"/></symbol>
+    <symbol id="i-substack" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40.025 10.082V5.5H7.747v4.582zm0 8.268v-4.58H7.747v4.581zm.231 24.149V22.318c0-.164-.973-.108-1.887-.108H9.402c-.914 0-1.655-.055-1.655.108v19.888c.281-.163 15.341-8.212 16.169-8.598c.516.297 13.646 7.338 16.34 8.891"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 48 48"><rect width="37" height="37" x="5.5" y="5.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" rx="4" ry="4"/><circle cx="35.35" cy="12.65" r="2.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="8.25" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M21.604 25.622L7.693 41.498M37.924 6.502L25.554 21.07M6.61 6.5l27.44 35h7.56l-27.439-35z"/></symbol>
+    <symbol id="i-throne" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m23.836 35.274l9.062-9.502c.536-.562.66-1.401.308-2.094l-8.542-16.82a.928.928 0 0 0-1.656 0l-8.541 16.82a1.83 1.83 0 0 0 .308 2.094z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M27.738 39.36a32140 32140 0 0 1-20.88-21.892c-.564-.59-1.543-.037-1.328.75l5.681 20.832a3.523 3.523 0 0 0 4.423 2.447c3.32-1.01 8.376-2.3 12.104-2.138Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M23.835 35.273c4.765-4.992 13.233-13.535 17.307-17.805c.565-.59 1.542-.038 1.328.749l-5.283 20.072a3.52 3.52 0 0 1-4.422 2.445a64 64 0 0 0-5.306-1.384"/></symbol>
+    <symbol id="i-loyalfans" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M10.5 5.5h27a5 5 0 0 1 5 5v27a5 5 0 0 1-5 5h-27a5 5 0 0 1-5-5v-27a5 5 0 0 1 5-5Z"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M14.5 15v18h8.5M26.5 33V15h8.5M26.5 24h7"/></symbol>
+  </svg>
+  <main class="lk">
+    <header class="lk__hd">
+      <img class="lk__mark" src="assets/mark.png" alt="">
+      <h1 class="lk__name" data-i18n="t002">Salem Asta</h1>
+      <p class="meta lk__place" data-i18n="t566">Bangkok</p>
+    </header>
+
+    <section class="lk__group" aria-label="Main links" data-i18n-aria-label="t567">
+      <ul class="lk__list">
+        <li><a class="is-primary" href="welcome.html"><span class="lk__lead"><img class="lk__ico lk__ico--mark" src="assets/mark.png" alt=""><span><span class="lk__t" data-i18n="t568">Official website</span><span class="lk__s" data-i18n="t569">Sessions, booking and gallery &#183; 20+</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://substack.com/@salemasta9" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-substack"/></svg><span><span class="lk__t" data-i18n="t570">Substack</span><span class="lk__s" data-i18n="t365">Writing</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://throne.com/salemasta" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-throne"/></svg><span><span class="lk__t" data-i18n="t287">Wishlist</span><span class="lk__s" data-i18n="t571">Throne</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+      </ul>
+    </section>
+
+    <section class="lk__group" aria-labelledby="lkSocial">
+      <p class="meta lk__label" id="lkSocial" data-i18n="t572">Social</p>
+      <ul class="lk__list">
+        <li><a href="https://bsky.app/profile/ladysalemasta.bsky.social" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-bluesky"/></svg><span><span class="lk__t" data-i18n="t573">Bluesky</span><span class="lk__s" data-i18n="t364">@ladysalemasta.bsky.social</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.instagram.com/mxsalemasta" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-instagram"/></svg><span><span class="lk__t" data-i18n="t574">Instagram</span><span class="lk__s" data-i18n="t370">@mxsalemasta</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://x.com/maitressesalem" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-x"/></svg><span><span class="lk__t" data-i18n="t575">X</span><span class="lk__s" data-i18n="t371">@maitressesalem</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+      </ul>
+    </section>
+
+    <section class="lk__group" aria-labelledby="lkAdult">
+      <p class="meta lk__label" id="lkAdult" data-i18n="t576">20+ only</p>
+      <ul class="lk__list">
+        <li><a href="https://fetlife.com/SalemAsta" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-fetlife"/></svg><span><span class="lk__t" data-i18n="t577">FetLife</span><span class="lk__s" data-i18n="t363">SalemAsta</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+        <li><a href="https://www.loyalfans.com/mistresssalemasta" target="_blank" rel="noopener"><span class="lk__lead"><svg class="ico lk__ico" aria-hidden="true"><use href="#i-loyalfans"/></svg><span><span class="lk__t" data-i18n="t578">LoyalFans</span><span class="lk__s" data-i18n="t368">mistresssalemasta</span></span></span><span class="lk__arrow" aria-hidden="true">&#8599;</span></a></li>
+      </ul>
+    </section>
+
+    <p class="meta lk__foot" data-i18n="t579">&copy; 2026 Salem Asta</p>
+  </main>
+
+  <script src="i18n.js"></script>
+  <script>
+    (function () {
+      var ok = window.matchMedia("(pointer:fine)").matches &&
+        !window.matchMedia("(prefers-reduced-motion:reduce)").matches &&
+        !("ontouchstart" in window);
+      if (!ok || typeof CURSOR_S_DEFAULT === "undefined") return;
+      var root = document.documentElement;
+      root.style.setProperty("--cur-default", CURSOR_S_DEFAULT);
+      root.style.setProperty("--cur-hover", CURSOR_S_HOVER);
+      root.classList.add("cx-loaded");
+    })();
+  </script>
+</body>
+
+</html>

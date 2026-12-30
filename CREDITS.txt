@@ -1,0 +1,8 @@
+Line icons: Arcticons by the Arcticons Team (Donnnno and contributors)
+https://github.com/Arcticons-Team/Arcticons
+Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+Icons used: fetlife, bluesky, substack-reader, instagram, x-twitter, throne.
+The LoyalFans monogram is an original drawing made to match.
+
+Fonts: Libre Franklin and Barlow Condensed, SIL Open Font License (see assets/fonts).
+Fonts: EB Garamond, SIL Open Font License (see assets/fonts/eb-garamond).
